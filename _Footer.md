@@ -1,6 +1,6 @@
 
 ***
 
-# 2017 Noah van der Aa.
+# © 2017 Noah van der Aa.
 
 ### Carrot CMS
