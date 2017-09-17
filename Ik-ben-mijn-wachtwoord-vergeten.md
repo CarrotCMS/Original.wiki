@@ -1,0 +1,1 @@
+Vraag aan de site-administrator om in de mysql database de tabel `users` op te zoeken, jouw gebruikersnaam vinden en het wachtwoord-veld veranderen naar `default`. Hierdoor zal je accountwachtwoord weer herstelt worden naar `admin`
